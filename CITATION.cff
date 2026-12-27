@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this repository and its exact revision. The proof was developed with AI assistance."
+title: "Counting centred equilateral lattice triangles for squarefree indices (OEIS A401850)"
+authors:
+  - family-names: "Albasha"
+    given-names: "Khaled"
+date-released: 2026-12-27
+version: "1.0.0"
+repository-code: "https://github.com/khaledm115/oeis-A401850"
